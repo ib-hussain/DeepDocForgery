@@ -24,7 +24,7 @@ data/processed/
 data/*.zip
 
 # Generated artefacts (folder documentation such as output/README.md stays tracked)
-# output/**/*.json
+output/**/*.json
 output/logs/
 output/hpo/
 output/manifests/
